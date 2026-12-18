@@ -1,0 +1,3 @@
+serviceName: demo-service
+repoURL: https://github.com/winscc/demo-service.git
+path: k8s
