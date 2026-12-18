@@ -1,0 +1,3 @@
+serviceName: payment-service
+repoURL: https://github.com/winscc/payment-service.git
+sourcePath: k8s
